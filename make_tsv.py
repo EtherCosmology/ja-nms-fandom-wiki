@@ -63,9 +63,9 @@ CONVERSION_TABLE = [
     ("<IMG>BRAKE<>",               "{{BTN|宇宙船減速}}"),
     # {"<IMG>GALAXYHOME<>",        ""},  # GALAXYMAP:現在地点に戻る
     # {"<IMG>GALAXY_NAV_R<>",      ""},  # GALAXYMAP:移動R
-    # {"<IMG>GALAXY_NAV_L<>",      ""},  # GALAXYMAP:移動
+    # {"<IMG>GALAXY_NAV_L<>",      ""},  # GALAXYMAP:移動L
     # {"<IMG>DESELECT<>",          ""},  # GALAXYMAP:終了
-    # ("<IMG>TECHMENU<>",          ""),  # アイテムケースでテクノロジー作成作成
+    # ("<IMG>TECHMENU<>",          ""),  # アイテムケースでテクノロジー作成
     # ("<IMG>PRODMENU<>",          ""),  # アイテムケースでアイテム作成
     # ("<IMG>DECONSTRUCT<>",       ""),  # 建築パーツの移動
     # ("<IMG>PIN_BUILD<>",         ""),  # 建設の設計図をピン留めする
