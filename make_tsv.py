@@ -2,7 +2,7 @@
 NMS の言語データ (MXML) から、英語・日本語の対応表 (TSV) を作る。
 
   既定 (パッチノート翻訳用):  形式：英語<TAB>日本語<TAB>// ID
-  --raw （変換なし）       :  形式：ID<TAB>日本語<TAB>英語
+  --raw （変換なし）      :  形式：ID<TAB>日本語<TAB>英語
 
   python make_tsv.py <MXMLのフォルダ> <出力.tsv>
 """
